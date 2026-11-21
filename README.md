@@ -1,9 +1,8 @@
 # Introduction 
-
-Yoooooooo, this is my attempt on making an alternative to omarchy, omarchy looks good but doesn't have everything out of the box becasue it isn't a desktop environment. Project Debikase, or SWan depending on what i feel like is the best, is my attempt on making sway fully configured out of the box on my preferred distro Debian.
+This is how i run my laptop. This i my dotfiles (for now) that i use. plan is probably to build on top of debian to make it better to use.
 
 ## Contents 
-* NIRI
-* QUICKSHELL
+* Config
+  - This is where i store all .config files running on the computer.
 
 # Test
