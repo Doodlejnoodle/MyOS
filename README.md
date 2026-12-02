@@ -5,4 +5,5 @@ This is how i run my laptop. This i my dotfiles (for now) that i use. plan is pr
 * Config
   - This is where i store all .config files running on the computer.
 
-# Test
+# Contribute
+Feel free to contribute, I would love to work on this with other people!
